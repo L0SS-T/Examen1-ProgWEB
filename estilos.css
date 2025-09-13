@@ -1,0 +1,84 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+main    {
+    width: calc(100%-45px);
+    margin-left: 0px;
+    flex: 1;
+}
+
+header  {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    box-sizing: border-box;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: calc(100%-45px);
+    background-color: white;
+    z-index: 100;
+
+}
+
+header ul {
+    list-style-type: none;
+    display:flex;
+    margin: 0;
+    padding-right: 90%;
+    
+    
+}
+header ul li {
+    margin: 10px;
+    
+}
+
+section {
+    padding-top: 80px;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+section h3 {
+    margin-left: 20px;
+    color: gray;
+}
+
+section .contenedor   {
+
+    height: calc(100vh-100px);
+    background-color: red;
+    background:linear-gradient();
+    padding-right: 25px;
+}
+
+section .banner {
+    width: 1200px;
+    padding-left: 20%;
+    padding-right: 10%;
+}
+.redondo {
+    size: cover;
+    height: fit-content;
+    border-radius: 10%;
+    object-fit: cover;
+}
+
+
+
+.logo {
+    width: 200px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 18px;
+    padding-bottom: 15px;
+    background-color: red;
+}
+
